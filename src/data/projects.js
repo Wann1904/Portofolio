@@ -20,7 +20,7 @@ export const projects = [
     result: 'RepairNote menghasilkan aplikasi pencatatan servis perangkat yang dapat membantu teknisi mengelola data servis secara lebih terorganisir. Aplikasi ini menyediakan fitur pencatatan informasi pelanggan dan perangkat, pemantauan status servis, serta penyimpanan riwayat servis menggunakan database lokal.',
     github: 'https://github.com/Wann1904/Service_note', // isi dengan URL repo GitHub jika sudah tersedia
     demo: 'https://github.com/Wann1904/Service_note/releases/tag/ServiceNote',
-    gallery: ["/images/ServiceNote1.jpeg","/images/ServiceNote2.jpeg"], // tambahkan path/URL screenshot di sini
+    gallery: [`${import.meta.env.BASE_URL}images/ServiceNote1.jpeg`, `${import.meta.env.BASE_URL}images/ServiceNote2.jpeg`], // tambahkan path/URL screenshot di sini
   },
   {
      slug: 'InstagramClone',
@@ -35,7 +35,7 @@ export const projects = [
      result: 'Menghasilkan aplikasi simulasi edukasi yang membantu pengguna memahami risiko phishing, mengenali halaman mencurigakan, serta meningkatkan kesadaran dalam menjaga keamanan data pribadi.',
      github: 'https://github.com/Wann1904/PKM_Php',
      demo: '',
-     gallery: ["/images/tampilan_awal_pkm.png"],
+     gallery: [`${import.meta.env.BASE_URL}images/tampilan_awal_pkm.png`],
    },
    {
      slug: 'Library Dashboard',
@@ -50,7 +50,7 @@ export const projects = [
      result: 'Meningkatkan efisiensi manajemen perpustakaan dan memberikan pengalaman pengguna yang lebih baik dalam mengakses layanan perpustakaan.',
      github: '',
      demo: '',
-     gallery: ["/images/dashboardPerpus.png","/images/perpus_about.png"],
+     gallery: [`${import.meta.env.BASE_URL}images/dashboardPerpus.png`, `${import.meta.env.BASE_URL}images/perpus_about.png`],
    },
    {
      slug: 'Portofolio Website',
@@ -65,7 +65,7 @@ export const projects = [
      result: 'it worked, the portfolio website is now live and effectively showcases my projects and provides information about me. It is responsive, visually appealing, and built using modern web technologies.',
      github: 'https://github.com/Wann1904/Portofolio',
      demo: '',
-     gallery: ["/images/porto.png"],
+     gallery: [`${import.meta.env.BASE_URL}images/porto.png`],
    },
    {
      slug: 'DcMusicBot',
@@ -80,6 +80,6 @@ export const projects = [
      result: 'The bot successfully plays music in Discord voice channels and provides a good user experience with a simple interface.',
      github: 'https://github.com/Wann1904/Dc_Music_bot',
      demo: '',
-     gallery: ["/images/djawa_overview.png","/images/djawa_activity.jpeg"],
+     gallery: [`${import.meta.env.BASE_URL}images/djawa_overview.png`, `${import.meta.env.BASE_URL}images/djawa_activity.jpeg`],
    },
 ]

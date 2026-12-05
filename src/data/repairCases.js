@@ -18,10 +18,10 @@ export const repairCases = [
     result: '',
     status: 'resolved', // 'in-progress' | 'resolved' | 'unresolved'
     photos: {
-      before: ["/images/engselTuf.jpeg"], // tambahkan path/URL screenshot di sini
-      motherboard: ["/images/moboTuf.jpeg"], // tambahkan path/URL screenshot di sini
+      before: [`${import.meta.env.BASE_URL}images/engselTuf.jpeg`], // tambahkan path/URL screenshot di sini
+      motherboard: [`${import.meta.env.BASE_URL}images/moboTuf.jpeg`], // tambahkan path/URL screenshot di sini
       measurement: [],
-      after: ["/images/engselAfter.jpeg"], // tambahkan path/URL screenshot di sini
+      after: [`${import.meta.env.BASE_URL}images/engselAfter.jpeg`], // tambahkan path/URL screenshot di sini
     },
   },
   // Tambahkan case baru di sini, contoh:
