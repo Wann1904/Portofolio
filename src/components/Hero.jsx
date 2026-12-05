@@ -52,7 +52,7 @@ export default function Hero() {
           {/* Profile Image */}
        <div className="w-full overflow-hidden rounded-xl border border-base-line">
   <img
-    src="/images/wannP.png"
+    src={`${import.meta.env.BASE_URL}/images/wannP.png`}
     alt="Ridwan Maulana Pratama"
     className="aspect-[5/3] w-full object-cover"
   />
