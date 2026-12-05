@@ -21,7 +21,7 @@ export const repairCases = [
       before: [`${import.meta.env.BASE_URL}images/engselTuf.jpeg`], // tambahkan path/URL screenshot di sini
       motherboard: [`${import.meta.env.BASE_URL}images/moboTuf.jpeg`], // tambahkan path/URL screenshot di sini
       measurement: [],
-      after: [`portofolio/images/engselAfter.jpeg`], // tambahkan path/URL screenshot di sini
+      after: [`${import.meta.env.BASE_URL}images/engselAfter.jpeg`], // tambahkan path/URL screenshot di sini
     },
   },
   // Tambahkan case baru di sini, contoh:
